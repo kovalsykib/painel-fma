@@ -1,5 +1,5 @@
 {
- "atualizado": "01/12/2026 às 06:14 (Brasília)",
+ "atualizado": "02/12/2026 às 11:33 (Brasília)",
  "modelo": "ECMWF IFS 0,25° (via Open-Meteo)",
  "modelo_id": "ecmwf_ifs025",
  "erros": [],
@@ -69,15 +69,6 @@
     "km": 24
    },
    "serie": [
-    {
-     "data": "2026-10-02",
-     "umidade": 88.0,
-     "chuva": 9.5,
-     "fma": 7.12,
-     "classe": "Médio",
-     "aviso": "",
-     "previsao": false
-    },
     {
      "data": "2026-10-03",
      "umidade": 93.0,
@@ -611,27 +602,36 @@
     },
     {
      "data": "2026-12-01",
-     "umidade": 72.0,
-     "chuva": 16.3,
+     "umidade": 65.0,
+     "chuva": 13.9,
      "fma": 0.0,
      "classe": "Nulo",
      "aviso": "",
-     "previsao": true
+     "previsao": false
     },
     {
      "data": "2026-12-02",
-     "umidade": 52.0,
-     "chuva": 7.8,
-     "fma": 1.92,
+     "umidade": 57.0,
+     "chuva": 8.0,
+     "fma": 1.75,
      "classe": "Pequeno",
      "aviso": "",
      "previsao": true
     },
     {
      "data": "2026-12-03",
-     "umidade": 87.0,
-     "chuva": 12.6,
-     "fma": 1.53,
+     "umidade": 89.0,
+     "chuva": 9.1,
+     "fma": 1.83,
+     "classe": "Pequeno",
+     "aviso": "",
+     "previsao": true
+    },
+    {
+     "data": "2026-12-04",
+     "umidade": 80.0,
+     "chuva": 6.1,
+     "fma": 1.98,
      "classe": "Pequeno",
      "aviso": "",
      "previsao": true
@@ -649,15 +649,6 @@
     "km": 18
    },
    "serie": [
-    {
-     "data": "2026-10-02",
-     "umidade": 89.0,
-     "chuva": 6.4,
-     "fma": 5.2,
-     "classe": "Médio",
-     "aviso": "",
-     "previsao": false
-    },
     {
      "data": "2026-10-03",
      "umidade": 94.0,
@@ -1191,27 +1182,36 @@
     },
     {
      "data": "2026-12-01",
-     "umidade": 75.0,
-     "chuva": 15.0,
-     "fma": 0.0,
-     "classe": "Nulo",
+     "umidade": 66.0,
+     "chuva": 12.8,
+     "fma": 1.77,
+     "classe": "Pequeno",
      "aviso": "",
-     "previsao": true
+     "previsao": false
     },
     {
      "data": "2026-12-02",
-     "umidade": 52.0,
-     "chuva": 8.6,
-     "fma": 1.92,
+     "umidade": 58.0,
+     "chuva": 6.5,
+     "fma": 2.43,
      "classe": "Pequeno",
      "aviso": "",
      "previsao": true
     },
     {
      "data": "2026-12-03",
-     "umidade": 90.0,
-     "chuva": 9.4,
-     "fma": 1.88,
+     "umidade": 92.0,
+     "chuva": 8.4,
+     "fma": 2.06,
+     "classe": "Pequeno",
+     "aviso": "",
+     "previsao": true
+    },
+    {
+     "data": "2026-12-04",
+     "umidade": 92.0,
+     "chuva": 8.5,
+     "fma": 1.91,
      "classe": "Pequeno",
      "aviso": "",
      "previsao": true
@@ -1229,15 +1229,6 @@
     "km": 15
    },
    "serie": [
-    {
-     "data": "2026-10-02",
-     "umidade": 86.0,
-     "chuva": 13.8,
-     "fma": 0.0,
-     "classe": "Nulo",
-     "aviso": "",
-     "previsao": false
-    },
     {
      "data": "2026-10-03",
      "umidade": 95.0,
@@ -1771,28 +1762,37 @@
     },
     {
      "data": "2026-12-01",
-     "umidade": 72.0,
-     "chuva": 18.1,
+     "umidade": 71.0,
+     "chuva": 16.3,
      "fma": 0.0,
      "classe": "Nulo",
      "aviso": "",
-     "previsao": true
+     "previsao": false
     },
     {
      "data": "2026-12-02",
-     "umidade": 48.0,
-     "chuva": 3.5,
-     "fma": 2.08,
+     "umidade": 49.0,
+     "chuva": 6.3,
+     "fma": 2.04,
      "classe": "Pequeno",
      "aviso": "",
      "previsao": true
     },
     {
      "data": "2026-12-03",
-     "umidade": 83.0,
-     "chuva": 18.7,
+     "umidade": 89.0,
+     "chuva": 19.9,
      "fma": 0.0,
      "classe": "Nulo",
+     "aviso": "",
+     "previsao": true
+    },
+    {
+     "data": "2026-12-04",
+     "umidade": 73.0,
+     "chuva": 6.6,
+     "fma": 1.37,
+     "classe": "Pequeno",
      "aviso": "",
      "previsao": true
     }
@@ -1809,15 +1809,6 @@
     "km": 13
    },
    "serie": [
-    {
-     "data": "2026-10-02",
-     "umidade": 81.0,
-     "chuva": 12.2,
-     "fma": 3.29,
-     "classe": "Médio",
-     "aviso": "",
-     "previsao": false
-    },
     {
      "data": "2026-10-03",
      "umidade": 95.0,
@@ -2351,28 +2342,37 @@
     },
     {
      "data": "2026-12-01",
-     "umidade": 73.0,
-     "chuva": 15.1,
-     "fma": 0.0,
-     "classe": "Nulo",
+     "umidade": 70.0,
+     "chuva": 12.5,
+     "fma": 1.69,
+     "classe": "Pequeno",
      "aviso": "",
-     "previsao": true
+     "previsao": false
     },
     {
      "data": "2026-12-02",
-     "umidade": 60.0,
-     "chuva": 7.1,
-     "fma": 1.67,
-     "classe": "Pequeno",
+     "umidade": 52.0,
+     "chuva": 4.7,
+     "fma": 3.11,
+     "classe": "Médio",
      "aviso": "",
      "previsao": true
     },
     {
      "data": "2026-12-03",
-     "umidade": 83.0,
-     "chuva": 16.9,
-     "fma": 0.0,
-     "classe": "Nulo",
+     "umidade": 89.0,
+     "chuva": 12.9,
+     "fma": 1.75,
+     "classe": "Pequeno",
+     "aviso": "",
+     "previsao": true
+    },
+    {
+     "data": "2026-12-04",
+     "umidade": 77.0,
+     "chuva": 11.6,
+     "fma": 1.65,
+     "classe": "Pequeno",
      "aviso": "",
      "previsao": true
     }
@@ -2389,15 +2389,6 @@
     "km": 25
    },
    "serie": [
-    {
-     "data": "2026-10-02",
-     "umidade": 92.0,
-     "chuva": 20.5,
-     "fma": 0.0,
-     "classe": "Nulo",
-     "aviso": "",
-     "previsao": false
-    },
     {
      "data": "2026-10-03",
      "umidade": 94.0,
@@ -2931,26 +2922,35 @@
     },
     {
      "data": "2026-12-01",
-     "umidade": 83.0,
-     "chuva": 9.8,
-     "fma": 1.69,
+     "umidade": 73.0,
+     "chuva": 8.3,
+     "fma": 1.86,
      "classe": "Pequeno",
      "aviso": "",
-     "previsao": true
+     "previsao": false
     },
     {
      "data": "2026-12-02",
-     "umidade": 63.0,
+     "umidade": 60.0,
      "chuva": 1.9,
-     "fma": 3.28,
+     "fma": 3.52,
      "classe": "Médio",
      "aviso": "",
      "previsao": true
     },
     {
      "data": "2026-12-03",
-     "umidade": 87.0,
-     "chuva": 14.7,
+     "umidade": 94.0,
+     "chuva": 22.6,
+     "fma": 0.0,
+     "classe": "Nulo",
+     "aviso": "",
+     "previsao": true
+    },
+    {
+     "data": "2026-12-04",
+     "umidade": 80.0,
+     "chuva": 21.0,
      "fma": 0.0,
      "classe": "Nulo",
      "aviso": "",
@@ -2969,15 +2969,6 @@
     "km": 19
    },
    "serie": [
-    {
-     "data": "2026-10-02",
-     "umidade": 89.0,
-     "chuva": 6.4,
-     "fma": 5.2,
-     "classe": "Médio",
-     "aviso": "",
-     "previsao": false
-    },
     {
      "data": "2026-10-03",
      "umidade": 94.0,
@@ -3511,27 +3502,36 @@
     },
     {
      "data": "2026-12-01",
-     "umidade": 75.0,
-     "chuva": 15.0,
-     "fma": 0.0,
-     "classe": "Nulo",
+     "umidade": 66.0,
+     "chuva": 12.8,
+     "fma": 1.77,
+     "classe": "Pequeno",
      "aviso": "",
-     "previsao": true
+     "previsao": false
     },
     {
      "data": "2026-12-02",
-     "umidade": 52.0,
-     "chuva": 8.6,
-     "fma": 1.92,
+     "umidade": 58.0,
+     "chuva": 6.5,
+     "fma": 2.43,
      "classe": "Pequeno",
      "aviso": "",
      "previsao": true
     },
     {
      "data": "2026-12-03",
-     "umidade": 90.0,
-     "chuva": 9.4,
-     "fma": 1.88,
+     "umidade": 92.0,
+     "chuva": 8.4,
+     "fma": 2.06,
+     "classe": "Pequeno",
+     "aviso": "",
+     "previsao": true
+    },
+    {
+     "data": "2026-12-04",
+     "umidade": 92.0,
+     "chuva": 8.5,
+     "fma": 1.91,
      "classe": "Pequeno",
      "aviso": "",
      "previsao": true
@@ -3549,15 +3549,6 @@
     "km": 18
    },
    "serie": [
-    {
-     "data": "2026-10-02",
-     "umidade": 96.0,
-     "chuva": 15.4,
-     "fma": 0.0,
-     "classe": "Nulo",
-     "aviso": "",
-     "previsao": false
-    },
     {
      "data": "2026-10-03",
      "umidade": 97.0,
@@ -4091,26 +4082,35 @@
     },
     {
      "data": "2026-12-01",
-     "umidade": 74.0,
-     "chuva": 12.9,
+     "umidade": 72.0,
+     "chuva": 13.8,
      "fma": 0.0,
      "classe": "Nulo",
      "aviso": "",
-     "previsao": true
+     "previsao": false
     },
     {
      "data": "2026-12-02",
-     "umidade": 72.0,
-     "chuva": 6.0,
-     "fma": 1.39,
+     "umidade": 65.0,
+     "chuva": 10.8,
+     "fma": 1.54,
      "classe": "Pequeno",
      "aviso": "",
      "previsao": true
     },
     {
      "data": "2026-12-03",
-     "umidade": 88.0,
-     "chuva": 8.5,
+     "umidade": 97.0,
+     "chuva": 9.5,
+     "fma": 1.65,
+     "classe": "Pequeno",
+     "aviso": "",
+     "previsao": true
+    },
+    {
+     "data": "2026-12-04",
+     "umidade": 97.0,
+     "chuva": 9.8,
      "fma": 1.69,
      "classe": "Pequeno",
      "aviso": "",
@@ -4129,15 +4129,6 @@
     "km": 20
    },
    "serie": [
-    {
-     "data": "2026-10-02",
-     "umidade": 81.0,
-     "chuva": 12.2,
-     "fma": 3.29,
-     "classe": "Médio",
-     "aviso": "",
-     "previsao": false
-    },
     {
      "data": "2026-10-03",
      "umidade": 95.0,
@@ -4671,28 +4662,37 @@
     },
     {
      "data": "2026-12-01",
-     "umidade": 73.0,
-     "chuva": 15.1,
-     "fma": 0.0,
-     "classe": "Nulo",
+     "umidade": 70.0,
+     "chuva": 12.5,
+     "fma": 1.69,
+     "classe": "Pequeno",
      "aviso": "",
-     "previsao": true
+     "previsao": false
     },
     {
      "data": "2026-12-02",
-     "umidade": 60.0,
-     "chuva": 7.1,
-     "fma": 1.67,
-     "classe": "Pequeno",
+     "umidade": 52.0,
+     "chuva": 4.7,
+     "fma": 3.11,
+     "classe": "Médio",
      "aviso": "",
      "previsao": true
     },
     {
      "data": "2026-12-03",
-     "umidade": 83.0,
-     "chuva": 16.9,
-     "fma": 0.0,
-     "classe": "Nulo",
+     "umidade": 89.0,
+     "chuva": 12.9,
+     "fma": 1.75,
+     "classe": "Pequeno",
+     "aviso": "",
+     "previsao": true
+    },
+    {
+     "data": "2026-12-04",
+     "umidade": 77.0,
+     "chuva": 11.6,
+     "fma": 1.65,
+     "classe": "Pequeno",
      "aviso": "",
      "previsao": true
     }
@@ -4709,15 +4709,6 @@
     "km": 16
    },
    "serie": [
-    {
-     "data": "2026-10-02",
-     "umidade": 89.0,
-     "chuva": 6.4,
-     "fma": 5.2,
-     "classe": "Médio",
-     "aviso": "",
-     "previsao": false
-    },
     {
      "data": "2026-10-03",
      "umidade": 94.0,
@@ -5251,27 +5242,36 @@
     },
     {
      "data": "2026-12-01",
-     "umidade": 75.0,
-     "chuva": 15.0,
-     "fma": 0.0,
-     "classe": "Nulo",
+     "umidade": 66.0,
+     "chuva": 12.8,
+     "fma": 1.77,
+     "classe": "Pequeno",
      "aviso": "",
-     "previsao": true
+     "previsao": false
     },
     {
      "data": "2026-12-02",
-     "umidade": 52.0,
-     "chuva": 8.6,
-     "fma": 1.92,
+     "umidade": 58.0,
+     "chuva": 6.5,
+     "fma": 2.43,
      "classe": "Pequeno",
      "aviso": "",
      "previsao": true
     },
     {
      "data": "2026-12-03",
-     "umidade": 90.0,
-     "chuva": 9.4,
-     "fma": 1.88,
+     "umidade": 92.0,
+     "chuva": 8.4,
+     "fma": 2.06,
+     "classe": "Pequeno",
+     "aviso": "",
+     "previsao": true
+    },
+    {
+     "data": "2026-12-04",
+     "umidade": 92.0,
+     "chuva": 8.5,
+     "fma": 1.91,
      "classe": "Pequeno",
      "aviso": "",
      "previsao": true
@@ -5289,15 +5289,6 @@
     "km": 14
    },
    "serie": [
-    {
-     "data": "2026-10-02",
-     "umidade": 94.0,
-     "chuva": 11.2,
-     "fma": 2.51,
-     "classe": "Pequeno",
-     "aviso": "",
-     "previsao": false
-    },
     {
      "data": "2026-10-03",
      "umidade": 96.0,
@@ -5831,28 +5822,37 @@
     },
     {
      "data": "2026-12-01",
-     "umidade": 75.0,
-     "chuva": 18.2,
+     "umidade": 81.0,
+     "chuva": 16.6,
      "fma": 0.0,
      "classe": "Nulo",
      "aviso": "",
-     "previsao": true
+     "previsao": false
     },
     {
      "data": "2026-12-02",
-     "umidade": 57.0,
-     "chuva": 5.3,
-     "fma": 1.75,
+     "umidade": 58.0,
+     "chuva": 3.8,
+     "fma": 1.72,
      "classe": "Pequeno",
      "aviso": "",
      "previsao": true
     },
     {
      "data": "2026-12-03",
-     "umidade": 91.0,
-     "chuva": 17.7,
+     "umidade": 98.0,
+     "chuva": 19.2,
      "fma": 0.0,
      "classe": "Nulo",
+     "aviso": "",
+     "previsao": true
+    },
+    {
+     "data": "2026-12-04",
+     "umidade": 86.0,
+     "chuva": 10.7,
+     "fma": 1.16,
+     "classe": "Pequeno",
      "aviso": "",
      "previsao": true
     }
@@ -5869,15 +5869,6 @@
     "km": 11
    },
    "serie": [
-    {
-     "data": "2026-10-02",
-     "umidade": 81.0,
-     "chuva": 12.2,
-     "fma": 3.29,
-     "classe": "Médio",
-     "aviso": "",
-     "previsao": false
-    },
     {
      "data": "2026-10-03",
      "umidade": 95.0,
@@ -6411,28 +6402,37 @@
     },
     {
      "data": "2026-12-01",
-     "umidade": 73.0,
-     "chuva": 15.1,
-     "fma": 0.0,
-     "classe": "Nulo",
+     "umidade": 70.0,
+     "chuva": 12.5,
+     "fma": 1.69,
+     "classe": "Pequeno",
      "aviso": "",
-     "previsao": true
+     "previsao": false
     },
     {
      "data": "2026-12-02",
-     "umidade": 60.0,
-     "chuva": 7.1,
-     "fma": 1.67,
-     "classe": "Pequeno",
+     "umidade": 52.0,
+     "chuva": 4.7,
+     "fma": 3.11,
+     "classe": "Médio",
      "aviso": "",
      "previsao": true
     },
     {
      "data": "2026-12-03",
-     "umidade": 83.0,
-     "chuva": 16.9,
-     "fma": 0.0,
-     "classe": "Nulo",
+     "umidade": 89.0,
+     "chuva": 12.9,
+     "fma": 1.75,
+     "classe": "Pequeno",
+     "aviso": "",
+     "previsao": true
+    },
+    {
+     "data": "2026-12-04",
+     "umidade": 77.0,
+     "chuva": 11.6,
+     "fma": 1.65,
+     "classe": "Pequeno",
      "aviso": "",
      "previsao": true
     }
@@ -6449,15 +6449,6 @@
     "km": 15
    },
    "serie": [
-    {
-     "data": "2026-10-02",
-     "umidade": 94.0,
-     "chuva": 11.2,
-     "fma": 2.51,
-     "classe": "Pequeno",
-     "aviso": "",
-     "previsao": false
-    },
     {
      "data": "2026-10-03",
      "umidade": 96.0,
@@ -6991,28 +6982,37 @@
     },
     {
      "data": "2026-12-01",
-     "umidade": 75.0,
-     "chuva": 18.2,
+     "umidade": 81.0,
+     "chuva": 16.6,
      "fma": 0.0,
      "classe": "Nulo",
      "aviso": "",
-     "previsao": true
+     "previsao": false
     },
     {
      "data": "2026-12-02",
-     "umidade": 57.0,
-     "chuva": 5.3,
-     "fma": 1.75,
+     "umidade": 58.0,
+     "chuva": 3.8,
+     "fma": 1.72,
      "classe": "Pequeno",
      "aviso": "",
      "previsao": true
     },
     {
      "data": "2026-12-03",
-     "umidade": 91.0,
-     "chuva": 17.7,
+     "umidade": 98.0,
+     "chuva": 19.2,
      "fma": 0.0,
      "classe": "Nulo",
+     "aviso": "",
+     "previsao": true
+    },
+    {
+     "data": "2026-12-04",
+     "umidade": 86.0,
+     "chuva": 10.7,
+     "fma": 1.16,
+     "classe": "Pequeno",
      "aviso": "",
      "previsao": true
     }
@@ -7029,15 +7029,6 @@
     "km": 6
    },
    "serie": [
-    {
-     "data": "2026-10-02",
-     "umidade": 90.0,
-     "chuva": 16.3,
-     "fma": 0.0,
-     "classe": "Nulo",
-     "aviso": "",
-     "previsao": false
-    },
     {
      "data": "2026-10-03",
      "umidade": 96.0,
@@ -7572,26 +7563,35 @@
     {
      "data": "2026-12-01",
      "umidade": 84.0,
-     "chuva": 9.4,
+     "chuva": 9.2,
      "fma": 1.67,
      "classe": "Pequeno",
      "aviso": "",
-     "previsao": true
+     "previsao": false
     },
     {
      "data": "2026-12-02",
-     "umidade": 67.0,
-     "chuva": 0.7,
-     "fma": 3.16,
+     "umidade": 56.0,
+     "chuva": 1.0,
+     "fma": 3.46,
      "classe": "Médio",
      "aviso": "",
      "previsao": true
     },
     {
      "data": "2026-12-03",
-     "umidade": 85.0,
-     "chuva": 9.2,
-     "fma": 2.44,
+     "umidade": 94.0,
+     "chuva": 10.2,
+     "fma": 1.76,
+     "classe": "Pequeno",
+     "aviso": "",
+     "previsao": true
+    },
+    {
+     "data": "2026-12-04",
+     "umidade": 72.0,
+     "chuva": 5.3,
+     "fma": 2.09,
      "classe": "Pequeno",
      "aviso": "",
      "previsao": true
@@ -7609,15 +7609,6 @@
     "km": 1
    },
    "serie": [
-    {
-     "data": "2026-10-02",
-     "umidade": 86.0,
-     "chuva": 13.8,
-     "fma": 0.0,
-     "classe": "Nulo",
-     "aviso": "",
-     "previsao": false
-    },
     {
      "data": "2026-10-03",
      "umidade": 95.0,
@@ -8151,28 +8142,37 @@
     },
     {
      "data": "2026-12-01",
-     "umidade": 72.0,
-     "chuva": 18.1,
+     "umidade": 71.0,
+     "chuva": 16.3,
      "fma": 0.0,
      "classe": "Nulo",
      "aviso": "",
-     "previsao": true
+     "previsao": false
     },
     {
      "data": "2026-12-02",
-     "umidade": 48.0,
-     "chuva": 3.5,
-     "fma": 2.08,
+     "umidade": 49.0,
+     "chuva": 6.3,
+     "fma": 2.04,
      "classe": "Pequeno",
      "aviso": "",
      "previsao": true
     },
     {
      "data": "2026-12-03",
-     "umidade": 83.0,
-     "chuva": 18.7,
+     "umidade": 89.0,
+     "chuva": 19.9,
      "fma": 0.0,
      "classe": "Nulo",
+     "aviso": "",
+     "previsao": true
+    },
+    {
+     "data": "2026-12-04",
+     "umidade": 73.0,
+     "chuva": 6.6,
+     "fma": 1.37,
+     "classe": "Pequeno",
      "aviso": "",
      "previsao": true
     }
@@ -8189,15 +8189,6 @@
     "km": 13
    },
    "serie": [
-    {
-     "data": "2026-10-02",
-     "umidade": 90.0,
-     "chuva": 9.5,
-     "fma": 3.62,
-     "classe": "Médio",
-     "aviso": "",
-     "previsao": false
-    },
     {
      "data": "2026-10-03",
      "umidade": 95.0,
@@ -8731,27 +8722,36 @@
     },
     {
      "data": "2026-12-01",
-     "umidade": 78.0,
-     "chuva": 14.9,
-     "fma": 0.0,
-     "classe": "Nulo",
+     "umidade": 75.0,
+     "chuva": 10.7,
+     "fma": 1.59,
+     "classe": "Pequeno",
      "aviso": "",
-     "previsao": true
+     "previsao": false
     },
     {
      "data": "2026-12-02",
-     "umidade": 60.0,
-     "chuva": 15.1,
-     "fma": 0.0,
-     "classe": "Nulo",
+     "umidade": 62.0,
+     "chuva": 12.3,
+     "fma": 1.93,
+     "classe": "Pequeno",
      "aviso": "",
      "previsao": true
     },
     {
      "data": "2026-12-03",
-     "umidade": 82.0,
-     "chuva": 6.6,
-     "fma": 1.22,
+     "umidade": 85.0,
+     "chuva": 10.4,
+     "fma": 1.56,
+     "classe": "Pequeno",
+     "aviso": "",
+     "previsao": true
+    },
+    {
+     "data": "2026-12-04",
+     "umidade": 81.0,
+     "chuva": 5.5,
+     "fma": 1.86,
      "classe": "Pequeno",
      "aviso": "",
      "previsao": true
