@@ -1,5 +1,5 @@
 {
- "atualizado": "13/12/2026 às 04:06 (Brasília)",
+ "atualizado": "13/12/2026 às 05:28 (Brasília)",
  "modelo": "ECMWF IFS 0,25° (via Open-Meteo)",
  "modelo_id": "ecmwf_ifs025",
  "erros": [],
@@ -4091,18 +4091,18 @@
     },
     {
      "data": "2026-12-13",
-     "umidade": 69.0,
-     "chuva": 8.5,
-     "fma": 1.45,
+     "umidade": 70.0,
+     "chuva": 9.1,
+     "fma": 1.43,
      "classe": "Pequeno",
      "aviso": "",
      "previsao": true
     },
     {
      "data": "2026-12-14",
-     "umidade": 62.0,
-     "chuva": 1.7,
-     "fma": 3.06,
+     "umidade": 63.0,
+     "chuva": 1.4,
+     "fma": 3.02,
      "classe": "Médio",
      "aviso": "",
      "previsao": true
@@ -4110,8 +4110,8 @@
     {
      "data": "2026-12-15",
      "umidade": 62.0,
-     "chuva": 1.5,
-     "fma": 4.68,
+     "chuva": 0.7,
+     "fma": 4.63,
      "classe": "Médio",
      "aviso": "",
      "previsao": true
@@ -8151,27 +8151,27 @@
     },
     {
      "data": "2026-12-13",
-     "umidade": 73.0,
-     "chuva": 10.6,
-     "fma": 2.98,
-     "classe": "Pequeno",
+     "umidade": 70.0,
+     "chuva": 11.9,
+     "fma": 3.04,
+     "classe": "Médio",
      "aviso": "",
      "previsao": true
     },
     {
      "data": "2026-12-14",
-     "umidade": 57.0,
-     "chuva": 0.9,
-     "fma": 4.73,
+     "umidade": 54.0,
+     "chuva": 2.7,
+     "fma": 3.98,
      "classe": "Médio",
      "aviso": "",
      "previsao": true
     },
     {
      "data": "2026-12-15",
-     "umidade": 48.0,
-     "chuva": 1.0,
-     "fma": 6.81,
+     "umidade": 51.0,
+     "chuva": 0.3,
+     "fma": 5.94,
      "classe": "Médio",
      "aviso": "",
      "previsao": true
@@ -8731,8 +8731,8 @@
     },
     {
      "data": "2026-12-13",
-     "umidade": 67.0,
-     "chuva": 16.1,
+     "umidade": 61.0,
+     "chuva": 17.0,
      "fma": 0.0,
      "classe": "Nulo",
      "aviso": "",
@@ -8741,7 +8741,7 @@
     {
      "data": "2026-12-14",
      "umidade": 65.0,
-     "chuva": 3.4,
+     "chuva": 7.1,
      "fma": 1.54,
      "classe": "Pequeno",
      "aviso": "",
@@ -8749,9 +8749,9 @@
     },
     {
      "data": "2026-12-15",
-     "umidade": 61.0,
-     "chuva": 2.0,
-     "fma": 3.18,
+     "umidade": 60.0,
+     "chuva": 0.4,
+     "fma": 3.21,
      "classe": "Médio",
      "aviso": "",
      "previsao": true
