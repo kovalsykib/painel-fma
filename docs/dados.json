@@ -1,5 +1,5 @@
 {
- "atualizado": "19/12/2026 às 17:25 (Brasília)",
+ "atualizado": "19/12/2026 às 19:52 (Brasília)",
  "modelo": "ECMWF IFS 0,25° (via Open-Meteo)",
  "modelo_id": "ecmwf_ifs025",
  "erros": [],
@@ -602,25 +602,25 @@
     },
     {
      "data": "2026-12-19",
-     "umidade": 58.0,
-     "chuva": 4.0,
-     "fma": 2.85,
-     "classe": "Pequeno",
+     "umidade": 46.0,
+     "chuva": 3.3,
+     "fma": 3.3,
+     "classe": "Médio",
      "aviso": "",
      "previsao": false
     },
     {
      "data": "2026-12-20",
-     "umidade": 52.0,
-     "chuva": 2.0,
-     "fma": 4.78,
-     "classe": "Médio",
+     "umidade": 55.0,
+     "chuva": 10.9,
+     "fma": 2.48,
+     "classe": "Pequeno",
      "aviso": "",
      "previsao": true
     },
     {
      "data": "2026-12-21",
-     "umidade": 67.0,
+     "umidade": 68.0,
      "chuva": 14.1,
      "fma": 0.0,
      "classe": "Nulo",
@@ -629,9 +629,9 @@
     },
     {
      "data": "2026-12-22",
-     "umidade": 56.0,
-     "chuva": 1.7,
-     "fma": 1.79,
+     "umidade": 57.0,
+     "chuva": 2.7,
+     "fma": 1.75,
      "classe": "Pequeno",
      "aviso": "",
      "previsao": true
@@ -1182,36 +1182,36 @@
     },
     {
      "data": "2026-12-19",
-     "umidade": 56.0,
+     "umidade": 43.0,
      "chuva": 2.0,
-     "fma": 3.48,
+     "fma": 4.02,
      "classe": "Médio",
      "aviso": "",
      "previsao": false
     },
     {
      "data": "2026-12-20",
-     "umidade": 58.0,
+     "umidade": 59.0,
      "chuva": 6.0,
-     "fma": 3.12,
+     "fma": 3.3,
      "classe": "Médio",
      "aviso": "",
      "previsao": true
     },
     {
      "data": "2026-12-21",
-     "umidade": 72.0,
+     "umidade": 70.0,
      "chuva": 11.0,
-     "fma": 2.01,
+     "fma": 2.09,
      "classe": "Pequeno",
      "aviso": "",
      "previsao": true
     },
     {
      "data": "2026-12-22",
-     "umidade": 54.0,
+     "umidade": 52.0,
      "chuva": 3.4,
-     "fma": 3.26,
+     "fma": 3.39,
      "classe": "Médio",
      "aviso": "",
      "previsao": true
@@ -1762,16 +1762,16 @@
     },
     {
      "data": "2026-12-19",
-     "umidade": 54.0,
+     "umidade": 43.0,
      "chuva": 3.5,
-     "fma": 3.0,
-     "classe": "Pequeno",
+     "fma": 3.47,
+     "classe": "Médio",
      "aviso": "",
      "previsao": false
     },
     {
      "data": "2026-12-20",
-     "umidade": 49.0,
+     "umidade": 54.0,
      "chuva": 7.9,
      "fma": 3.24,
      "classe": "Médio",
@@ -1780,18 +1780,18 @@
     },
     {
      "data": "2026-12-21",
-     "umidade": 72.0,
+     "umidade": 65.0,
      "chuva": 4.7,
-     "fma": 3.66,
+     "fma": 3.81,
      "classe": "Médio",
      "aviso": "",
      "previsao": true
     },
     {
      "data": "2026-12-22",
-     "umidade": 49.0,
+     "umidade": 54.0,
      "chuva": 0.5,
-     "fma": 5.7,
+     "fma": 5.66,
      "classe": "Médio",
      "aviso": "",
      "previsao": true
@@ -2342,36 +2342,36 @@
     },
     {
      "data": "2026-12-19",
-     "umidade": 58.0,
+     "umidade": 48.0,
      "chuva": 2.6,
-     "fma": 2.84,
-     "classe": "Pequeno",
+     "fma": 3.19,
+     "classe": "Médio",
      "aviso": "",
      "previsao": false
     },
     {
      "data": "2026-12-20",
-     "umidade": 48.0,
+     "umidade": 58.0,
      "chuva": 8.9,
-     "fma": 3.22,
+     "fma": 3.0,
      "classe": "Médio",
      "aviso": "",
      "previsao": true
     },
     {
      "data": "2026-12-21",
-     "umidade": 72.0,
+     "umidade": 73.0,
      "chuva": 5.5,
-     "fma": 2.68,
+     "fma": 2.57,
      "classe": "Pequeno",
      "aviso": "",
      "previsao": true
     },
     {
      "data": "2026-12-22",
-     "umidade": 53.0,
+     "umidade": 49.0,
      "chuva": 0.9,
-     "fma": 4.56,
+     "fma": 4.61,
      "classe": "Médio",
      "aviso": "",
      "previsao": true
@@ -2922,36 +2922,36 @@
     },
     {
      "data": "2026-12-19",
-     "umidade": 77.0,
+     "umidade": 71.0,
      "chuva": 2.3,
-     "fma": 2.84,
+     "fma": 2.95,
      "classe": "Pequeno",
      "aviso": "",
      "previsao": false
     },
     {
      "data": "2026-12-20",
-     "umidade": 60.0,
+     "umidade": 63.0,
      "chuva": 5.3,
-     "fma": 2.8,
+     "fma": 2.77,
      "classe": "Pequeno",
      "aviso": "",
      "previsao": true
     },
     {
      "data": "2026-12-21",
-     "umidade": 75.0,
+     "umidade": 78.0,
      "chuva": 4.8,
-     "fma": 3.29,
+     "fma": 3.22,
      "classe": "Médio",
      "aviso": "",
      "previsao": true
     },
     {
      "data": "2026-12-22",
-     "umidade": 77.0,
+     "umidade": 78.0,
      "chuva": 2.6,
-     "fma": 3.6,
+     "fma": 3.53,
      "classe": "Médio",
      "aviso": "",
      "previsao": true
@@ -3502,36 +3502,36 @@
     },
     {
      "data": "2026-12-19",
-     "umidade": 56.0,
+     "umidade": 43.0,
      "chuva": 2.0,
-     "fma": 3.48,
+     "fma": 4.02,
      "classe": "Médio",
      "aviso": "",
      "previsao": false
     },
     {
      "data": "2026-12-20",
-     "umidade": 58.0,
+     "umidade": 59.0,
      "chuva": 6.0,
-     "fma": 3.12,
+     "fma": 3.3,
      "classe": "Médio",
      "aviso": "",
      "previsao": true
     },
     {
      "data": "2026-12-21",
-     "umidade": 72.0,
+     "umidade": 70.0,
      "chuva": 11.0,
-     "fma": 2.01,
+     "fma": 2.09,
      "classe": "Pequeno",
      "aviso": "",
      "previsao": true
     },
     {
      "data": "2026-12-22",
-     "umidade": 54.0,
+     "umidade": 52.0,
      "chuva": 3.4,
-     "fma": 3.26,
+     "fma": 3.39,
      "classe": "Médio",
      "aviso": "",
      "previsao": true
