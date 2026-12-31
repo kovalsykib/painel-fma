@@ -134,6 +134,7 @@
 3300308;Barra do Piraí;2026-12-28;57,0;1,6;18,98;Alto;
 3300308;Barra do Piraí;2026-12-29;48,0;1,2;21,06;Muito alto;
 3300308;Barra do Piraí;2026-12-30;39,0;0,0;23,63;Muito alto;
+3300308;Barra do Piraí;2026-12-31;39,0;0,0;26,19;Muito alto;
 3301801;Engenheiro Paulo de Frontin;2026-08-18;52,0;;1,92;Pequeno;chuva ausente (assumida 0 mm)
 3301801;Engenheiro Paulo de Frontin;2026-08-19;41,0;0,0;4,36;Médio;
 3301801;Engenheiro Paulo de Frontin;2026-08-20;42,0;0,0;6,74;Médio;
@@ -269,6 +270,7 @@
 3301801;Engenheiro Paulo de Frontin;2026-12-28;61,0;1,4;18,29;Alto;
 3301801;Engenheiro Paulo de Frontin;2026-12-29;51,0;1,0;20,25;Muito alto;
 3301801;Engenheiro Paulo de Frontin;2026-12-30;44,0;0,0;22,53;Muito alto;
+3301801;Engenheiro Paulo de Frontin;2026-12-31;43,0;0,0;24,85;Muito alto;
 3302007;Itaguaí;2026-08-18;41,0;;2,44;Pequeno;chuva ausente (assumida 0 mm)
 3302007;Itaguaí;2026-08-19;34,0;0,0;5,38;Médio;
 3302007;Itaguaí;2026-08-20;46,0;0,0;7,55;Médio;
@@ -404,6 +406,7 @@
 3302007;Itaguaí;2026-12-28;69,0;1,8;20,48;Muito alto;
 3302007;Itaguaí;2026-12-29;43,0;1,5;22,81;Muito alto;
 3302007;Itaguaí;2026-12-30;39,0;0,0;25,37;Muito alto;
+3302007;Itaguaí;2026-12-31;38,0;0,0;28,0;Muito alto;
 3302270;Japeri;2026-08-18;42,0;;2,38;Pequeno;chuva ausente (assumida 0 mm)
 3302270;Japeri;2026-08-19;33,0;0,0;5,41;Médio;
 3302270;Japeri;2026-08-20;49,0;0,0;7,45;Médio;
@@ -538,7 +541,8 @@
 3302270;Japeri;2026-12-27;52,0;0,0;19,29;Alto;
 3302270;Japeri;2026-12-28;57,0;2,1;21,05;Muito alto;
 3302270;Japeri;2026-12-29;42,0;2,1;23,43;Muito alto;
-3302270;Japeri;2026-12-30;36,0;0,0;26,21;Muito alto;
+3302270;Japeri;2026-12-30;35,0;0,0;26,29;Muito alto;
+3302270;Japeri;2026-12-31;32,0;0,0;29,41;Muito alto;
 3302601;Mangaratiba;2026-08-31;85,0;;1,18;Pequeno;chuva ausente (assumida 0 mm)
 3302601;Mangaratiba;2026-09-01;86,0;2,2;2,34;Pequeno;
 3302601;Mangaratiba;2026-09-02;58,0;13,3;0,0;Nulo;
@@ -661,6 +665,7 @@
 3302601;Mangaratiba;2026-12-28;75,0;3,6;12,08;Alto;
 3302601;Mangaratiba;2026-12-29;66,0;1,9;13,6;Alto;
 3302601;Mangaratiba;2026-12-30;41,0;0,0;16,04;Alto;
+3302601;Mangaratiba;2026-12-31;35,0;0,0;18,89;Alto;
 3302809;Mendes;2026-08-18;52,0;;1,92;Pequeno;chuva ausente (assumida 0 mm)
 3302809;Mendes;2026-08-19;41,0;0,0;4,36;Médio;
 3302809;Mendes;2026-08-20;42,0;0,0;6,74;Médio;
@@ -796,6 +801,7 @@
 3302809;Mendes;2026-12-28;61,0;1,4;18,29;Alto;
 3302809;Mendes;2026-12-29;51,0;1,0;20,25;Muito alto;
 3302809;Mendes;2026-12-30;44,0;0,0;22,53;Muito alto;
+3302809;Mendes;2026-12-31;43,0;0,0;24,85;Muito alto;
 3302908;Miguel Pereira;2026-08-18;49,0;;2,04;Pequeno;chuva ausente (assumida 0 mm)
 3302908;Miguel Pereira;2026-08-19;35,0;0,0;4,9;Médio;
 3302908;Miguel Pereira;2026-08-20;40,0;0,0;7,4;Médio;
@@ -930,7 +936,8 @@
 3302908;Miguel Pereira;2026-12-27;51,0;0,7;17,12;Alto;
 3302908;Miguel Pereira;2026-12-28;56,0;3,5;13,77;Alto;
 3302908;Miguel Pereira;2026-12-29;53,0;2,1;15,66;Alto;
-3302908;Miguel Pereira;2026-12-30;52,0;0,0;17,58;Alto;
+3302908;Miguel Pereira;2026-12-30;51,0;0,0;17,62;Alto;
+3302908;Miguel Pereira;2026-12-31;49,0;0,0;19,66;Alto;
 3303500;Nova Iguaçu;2026-08-18;42,0;;2,38;Pequeno;chuva ausente (assumida 0 mm)
 3303500;Nova Iguaçu;2026-08-19;33,0;0,0;5,41;Médio;
 3303500;Nova Iguaçu;2026-08-20;49,0;0,0;7,45;Médio;
@@ -1065,7 +1072,8 @@
 3303500;Nova Iguaçu;2026-12-27;52,0;0,0;19,29;Alto;
 3303500;Nova Iguaçu;2026-12-28;57,0;2,1;21,05;Muito alto;
 3303500;Nova Iguaçu;2026-12-29;42,0;2,1;23,43;Muito alto;
-3303500;Nova Iguaçu;2026-12-30;36,0;0,0;26,21;Muito alto;
+3303500;Nova Iguaçu;2026-12-30;35,0;0,0;26,29;Muito alto;
+3303500;Nova Iguaçu;2026-12-31;32,0;0,0;29,41;Muito alto;
 3303609;Paracambi;2026-08-18;52,0;;1,92;Pequeno;chuva ausente (assumida 0 mm)
 3303609;Paracambi;2026-08-19;41,0;0,0;4,36;Médio;
 3303609;Paracambi;2026-08-20;42,0;0,0;6,74;Médio;
@@ -1201,6 +1209,7 @@
 3303609;Paracambi;2026-12-28;61,0;1,4;18,29;Alto;
 3303609;Paracambi;2026-12-29;51,0;1,0;20,25;Muito alto;
 3303609;Paracambi;2026-12-30;44,0;0,0;22,53;Muito alto;
+3303609;Paracambi;2026-12-31;43,0;0,0;24,85;Muito alto;
 3304003;Piraí;2026-08-18;53,0;;1,89;Pequeno;chuva ausente (assumida 0 mm)
 3304003;Piraí;2026-08-19;40,0;0,0;4,39;Médio;
 3304003;Piraí;2026-08-20;44,0;0,0;6,66;Médio;
@@ -1336,6 +1345,7 @@
 3304003;Piraí;2026-12-28;78,0;3,6;12,68;Alto;
 3304003;Piraí;2026-12-29;51,0;1,2;14,64;Alto;
 3304003;Piraí;2026-12-30;44,0;0,0;16,91;Alto;
+3304003;Piraí;2026-12-31;42,0;0,0;19,29;Alto;
 3304144;Queimados;2026-08-18;42,0;;2,38;Pequeno;chuva ausente (assumida 0 mm)
 3304144;Queimados;2026-08-19;33,0;0,0;5,41;Médio;
 3304144;Queimados;2026-08-20;49,0;0,0;7,45;Médio;
@@ -1470,7 +1480,8 @@
 3304144;Queimados;2026-12-27;52,0;0,0;19,29;Alto;
 3304144;Queimados;2026-12-28;57,0;2,1;21,05;Muito alto;
 3304144;Queimados;2026-12-29;42,0;2,1;23,43;Muito alto;
-3304144;Queimados;2026-12-30;36,0;0,0;26,21;Muito alto;
+3304144;Queimados;2026-12-30;35,0;0,0;26,29;Muito alto;
+3304144;Queimados;2026-12-31;32,0;0,0;29,41;Muito alto;
 3304409;Rio Claro;2026-08-18;53,0;;1,89;Pequeno;chuva ausente (assumida 0 mm)
 3304409;Rio Claro;2026-08-19;40,0;0,0;4,39;Médio;
 3304409;Rio Claro;2026-08-20;44,0;0,0;6,66;Médio;
@@ -1606,6 +1617,7 @@
 3304409;Rio Claro;2026-12-28;78,0;3,6;12,68;Alto;
 3304409;Rio Claro;2026-12-29;51,0;1,2;14,64;Alto;
 3304409;Rio Claro;2026-12-30;44,0;0,0;16,91;Alto;
+3304409;Rio Claro;2026-12-31;42,0;0,0;19,29;Alto;
 3304557;Rio de Janeiro;2026-08-18;58,0;;1,72;Pequeno;chuva ausente (assumida 0 mm)
 3304557;Rio de Janeiro;2026-08-19;51,0;0,0;3,68;Médio;
 3304557;Rio de Janeiro;2026-08-20;78,0;0,0;4,97;Médio;
@@ -1741,6 +1753,7 @@
 3304557;Rio de Janeiro;2026-12-28;80,0;1,8;16,12;Alto;
 3304557;Rio de Janeiro;2026-12-29;70,0;0,3;17,55;Alto;
 3304557;Rio de Janeiro;2026-12-30;55,0;0,1;19,37;Alto;
+3304557;Rio de Janeiro;2026-12-31;45,0;0,0;21,59;Muito alto;
 3305554;Seropédica;2026-08-18;41,0;;2,44;Pequeno;chuva ausente (assumida 0 mm)
 3305554;Seropédica;2026-08-19;34,0;0,0;5,38;Médio;
 3305554;Seropédica;2026-08-20;46,0;0,0;7,55;Médio;
@@ -1876,6 +1889,7 @@
 3305554;Seropédica;2026-12-28;69,0;1,8;20,48;Muito alto;
 3305554;Seropédica;2026-12-29;43,0;1,5;22,81;Muito alto;
 3305554;Seropédica;2026-12-30;39,0;0,0;25,37;Muito alto;
+3305554;Seropédica;2026-12-31;38,0;0,0;28,0;Muito alto;
 3306206;Vassouras;2026-08-18;53,0;;1,89;Pequeno;chuva ausente (assumida 0 mm)
 3306206;Vassouras;2026-08-19;44,0;0,0;4,16;Médio;
 3306206;Vassouras;2026-08-20;43,0;0,0;6,49;Médio;
@@ -2011,3 +2025,4 @@
 3306206;Vassouras;2026-12-28;54,0;0,4;18,32;Alto;
 3306206;Vassouras;2026-12-29;53,0;0,0;20,2;Muito alto;
 3306206;Vassouras;2026-12-30;48,0;0,0;22,29;Muito alto;
+3306206;Vassouras;2026-12-31;50,0;0,0;24,29;Muito alto;
